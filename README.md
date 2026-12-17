@@ -27,18 +27,12 @@ This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Am
 - **Environment:** Jupyter Notebook
 
 ---
-
-##🚀 Key Steps in the Analysis
-Data Loading & Inspection — Explored dataset shape, columns, data types, and summary statistics.
-
-Data Cleaning — Treated null values, standardized date/currency formats, and handled outliers.
-
-Univariate & Bivariate Analysis — Examined distributions of order amounts, quantities, categories, and discounts.
-
-Trend & Performance Visualization — Created bar charts, line plots, heatmaps, and box plots to highlight patterns.
-
-Insight Generation — Summarized key takeaways and business recommendations.
-
----
+## 📂 Repository Structure
+```text
+Amazon-Sales-EDA/
+│
+├── Amazon_Sales_EDA.ipynb    # Main Jupyter Notebook containing code, visualizations & insights
+├── README.md                 # Project documentation
+└── images/                   # (Optional) Key exported charts & dashboard screenshots
 
 
