@@ -1,5 +1,29 @@
-# Amazon Sales Exploratory Data Analysis (EDA) 
-- Data Preprocessing & Quality: Executed comprehensive data cleaning pipelines to resolve missing values, eliminate duplicates, and standardize inconsistent formatting across extensive product listings.
-- ​Statistical Correlation & EDA: Conducted statistical analysis to uncover hidden correlations between discount percentages, customer rating counts, and transactional volumes, revealing how promotional pricing drives buyer engagement.
-- ​Advanced Product Segmentation: Classified inventory based on price ranges, discount tiers, and customer satisfaction metrics to successfully isolate high-performing products from low-performing segments.
-- ​Advanced Visualization & Insights: Engineered data-driven visual charts (including box plots for outlier detection, distribution histograms, and correlation heatmaps) to turn complex pricing metrics into actionable business recommendations for stakeholders.
+# 📦 Amazon Sales Dataset — Exploratory Data Analysis (EDA) 📊
+
+![Python](https://img.shields.io/badge/Python-3.8+-blue?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-Statistical%20Graphics-4c72b0?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+
+## 📌 Project Overview
+This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Amazon Sales Dataset** to uncover consumer purchasing behavior, top-performing product categories, seasonal demand trends, and revenue drivers. The goal is to transform raw e-commerce transaction data into **actionable business insights** for inventory planning and marketing optimization.
+
+---
+
+## 🎯 Objectives
+- 🧹 **Data Cleaning & Preprocessing:** Handle missing values, remove duplicates, fix data types, and standardize column formatting.
+- 📈 **Sales & Revenue Analysis:** Identify monthly/yearly sales trends and peak revenue periods.
+- 🛍️ **Category & Product Insights:** Determine best-selling and most profitable product categories.
+- 🔍 **Customer & Regional Trends:** Analyze order distribution, fulfillment preferences, and cancellation/return rates.
+- 📊 **Data Visualization:** Communicate findings clearly using intuitive charts and statistical plots.
+
+---
+
+## 🛠️ Tech Stack & Tools
+- **Language:** Python
+- **Data Manipulation:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Environment:** Jupyter Notebook
+
+---
