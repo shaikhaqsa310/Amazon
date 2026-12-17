@@ -19,7 +19,19 @@ This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Am
 - 📊 **Data Visualization:** Communicate findings clearly using intuitive charts and statistical plots.
   
 ---
+## Visual Previews
 
+### Numerical Feature Relationships
+![Correlation Heatmap](images/correlation_heatmap.png)
+
+*Figure 1: Correlation matrix across numeric features (actual price, discounted price, discount percentage, rating, and rating count).*
+
+### Discount Depth vs. Customer Ratings
+![Discount vs. Rating Box Plot](images/discount-boxplot.png)
+
+*Figure 2: Distribution of product ratings across discount tiers, highlighting median ratings and outliers.*
+
+---
 ## 🛠️ Tech Stack & Tools
 - **Language:** Python
 - **Data Manipulation:** Pandas, NumPy
@@ -41,6 +53,7 @@ This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Am
 5. **Insight Generation** — Summarized key takeaways and business recommendations.
 
 ---
+
 ## ⚙️ How to Run Locally
 
 1. **Clone the repository:**
