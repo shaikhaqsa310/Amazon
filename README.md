@@ -35,7 +35,7 @@ Amazon-Sales-EDA/
 ├── README.md                 # Project documentation
 └── images/                   # (Optional) Key exported charts & dashboard screenshots
 
----
+
 ## 🚀 Key Steps in the Analysis
 1. **Data Loading & Inspection** — Explored dataset shape, columns, data types, and summary statistics.
 2. **Data Cleaning** — Treated null values, standardized date/currency formats, and handled outliers.
@@ -43,5 +43,5 @@ Amazon-Sales-EDA/
 4. **Trend & Performance Visualization** — Created bar charts, line plots, heatmaps, and box plots to highlight patterns.
 5. **Insight Generation** — Summarized key takeaways and business recommendations.
 
----
+
 
