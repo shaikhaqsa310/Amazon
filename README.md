@@ -17,7 +17,7 @@ This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Am
 - 🛍️ **Category & Product Insights:** Determine best-selling and most profitable product categories.
 - 🔍 **Customer & Regional Trends:** Analyze order distribution, fulfillment preferences, and cancellation/return rates.
 - 📊 **Data Visualization:** Communicate findings clearly using intuitive charts and statistical plots.
-
+  
 ---
 
 ## 🛠️ Tech Stack & Tools
@@ -27,14 +27,6 @@ This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Am
 - **Environment:** Jupyter Notebook
 
 ---
-## 📂 Repository Structure
-```text
-Amazon-Sales-EDA/
-│
-├── Amazon_Sales_EDA.ipynb    # Main Jupyter Notebook containing code, visualizations & insights
-├── README.md                 # Project documentation
-└── images/                   # (Optional) Key exported charts & dashboard screenshots
-
 
 ## 🚀 Key Steps in the Analysis
 
@@ -48,18 +40,7 @@ Amazon-Sales-EDA/
 
 5. **Insight Generation** — Summarized key takeaways and business recommendations.
 
-## 💡 Key Business Insights
-
-*(Tip: Replace these with your exact numbers from the notebook so recruiters see quantified impact!)*
-
-* 🏆 **Top Category:** `[Insert Category Name]` generated the highest share of total revenue (`[X]%`).
-
-* 📅 **Peak Sales Period:** Sales peaked during `[Insert Month/Quarter]`, indicating strong seasonal demand.
-
-* 📉 **Cancellation/Return Rate:** `[X]%` of orders were cancelled/returned, concentrated mostly in `[Insert Category/Segment]`.
-
-* 💰 **High-Value Orders:** Focusing promotions on `[Insert Top Region/Channel]` can maximize average order value (AOV).
-
+---
 ## ⚙️ How to Run Locally
 
 1. **Clone the repository:**
