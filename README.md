@@ -28,7 +28,7 @@ This project performs an in-depth **Exploratory Data Analysis (EDA)** on an **Am
 
 ---
 
-🚀 Key Steps in the Analysis
+##🚀 Key Steps in the Analysis
 Data Loading & Inspection — Explored dataset shape, columns, data types, and summary statistics.
 
 Data Cleaning — Treated null values, standardized date/currency formats, and handled outliers.
