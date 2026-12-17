@@ -37,11 +37,72 @@ Amazon-Sales-EDA/
 
 
 ## 🚀 Key Steps in the Analysis
+
 1. **Data Loading & Inspection** — Explored dataset shape, columns, data types, and summary statistics.
+
 2. **Data Cleaning** — Treated null values, standardized date/currency formats, and handled outliers.
+
 3. **Univariate & Bivariate Analysis** — Examined distributions of order amounts, quantities, categories, and discounts.
+
 4. **Trend & Performance Visualization** — Created bar charts, line plots, heatmaps, and box plots to highlight patterns.
+
 5. **Insight Generation** — Summarized key takeaways and business recommendations.
 
+## 💡 Key Business Insights
 
+*(Tip: Replace these with your exact numbers from the notebook so recruiters see quantified impact!)*
+
+* 🏆 **Top Category:** `[Insert Category Name]` generated the highest share of total revenue (`[X]%`).
+
+* 📅 **Peak Sales Period:** Sales peaked during `[Insert Month/Quarter]`, indicating strong seasonal demand.
+
+* 📉 **Cancellation/Return Rate:** `[X]%` of orders were cancelled/returned, concentrated mostly in `[Insert Category/Segment]`.
+
+* 💰 **High-Value Orders:** Focusing promotions on `[Insert Top Region/Channel]` can maximize average order value (AOV).
+
+## ⚙️ How to Run Locally
+
+1. **Clone the repository:**
+
+   ```
+   git clone https://github.com/shaikhaqsa310/Amazon-Sales-EDA.git
+   
+   ```
+
+2. **Navigate to the project directory:**
+
+   ```
+   cd Amazon-Sales-EDA
+   
+   ```
+
+3. **Install dependencies:**
+
+   ```
+   pip install pandas numpy matplotlib seaborn jupyter
+   
+   ```
+
+4. **Launch Jupyter Notebook:**
+
+   ```
+   jupyter notebook Amazon_Sales_EDA.ipynb
+   
+   ```
+
+## 🔮 Future Enhancements
+
+* Build an interactive **Power BI** dashboard connected to this cleaned dataset.
+
+* Perform **RFM (Recency, Frequency, Monetary)** customer segmentation.
+
+* Apply time-series forecasting to predict future monthly sales.
+
+## 👩‍💻 Author
+
+**Aqsa Shaikh**
+
+* 💼 Aspiring Data Analyst | Python • SQL • Excel • Power BI
+
+* 🔗 [LinkedIn](https://www.linkedin.com/in/aqsashaikh06) | [GitHub](https://github.com/shaikhaqsa310)
 
